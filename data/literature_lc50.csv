@@ -1,0 +1,19 @@
+id,source,route,powder,consolidation,sample,temperature_C,hold_time_h,heating_rate_C_min,forming,rel_density_pct,density_flag,grain_size_um,grain_size_sd_um,lotgering_111,alkali_addition,crushed_after_calcination,notes
+S24-T1000,Sanjuan2024_BSECV,coprecipitation,lab (calcined 850C/2h),conventional,TLC50,1000,2,4,uniaxial ~750 MPa; vertical sintering,60,approx,,,,,,"'around 60% dense' (weight/volume); grain size and LF not given"
+S24-T1200,Sanjuan2024_BSECV,coprecipitation,lab (calcined 850C/2h),conventional,TLC50,1200,2,4,uniaxial ~750 MPa; vertical sintering,,,0.15,0.03,0.54,,,
+S24-T1300,Sanjuan2024_BSECV,coprecipitation,lab (calcined 850C/2h),conventional,TLC50,1300,2,4,uniaxial ~750 MPa; vertical sintering,90,approx,0.67,0.21,0.74,,,"density 'around 90%' (weight/volume)"
+S24-T1400,Sanjuan2024_BSECV,coprecipitation,lab (calcined 850C/2h),conventional,TLC50,1400,2,4,uniaxial ~750 MPa; vertical sintering,90,approx,1.55,0.61,0.95,,,"density 'around 90%' by weight/volume in UV-Vis section, but same pellet called 'fully dense' in conductivity section: internal inconsistency"
+S24-U1000,Sanjuan2024_BSECV,commercial (Trixotech),commercial,conventional,ULC50,1000,2,4,uniaxial ~750 MPa; vertical sintering,60,approx,,,0,,,
+S24-U1200,Sanjuan2024_BSECV,commercial (Trixotech),commercial,conventional,ULC50,1200,2,4,uniaxial ~750 MPa; vertical sintering,,,0.20,0.06,0,,,
+S24-U1300,Sanjuan2024_BSECV,commercial (Trixotech),commercial,conventional,ULC50,1300,2,4,uniaxial ~750 MPa; vertical sintering,90,approx,0.62,0.22,0,,,
+S24-U1400,Sanjuan2024_BSECV,commercial (Trixotech),commercial,conventional,ULC50,1400,2,4,uniaxial ~750 MPa; vertical sintering,90,approx,1.19,0.52,0,,,
+L23-T1450,Lakshya2023_TCA,coprecipitation,lab (calcined 850C/2h),conventional,TLC50,1450,2,4,uniaxial 6 t; 13 mm die; vertical sintering,98,lower_bound,,,0.95,,,"relative density reported as '>98%' (Archimedes)"
+L23-T1500,Lakshya2023_TCA,coprecipitation,lab (calcined 850C/2h),conventional,TLC50 (dilatometry pellet),1500,2,4,uniaxial 1 t; 8 mm die; vertical sintering,98,lower_bound,,,,,,"LF not reported for this pellet; '>98%' stated for all pellets"
+L23-U1550,Lakshya2023_TCA,commercial (Trixotech),commercial,conventional,ULC50,1550,2,4,uniaxial 6 t; 13 mm die; vertical sintering,98,lower_bound,,,0,,,"commercial powder needed 1550C vs 1450C for lab powder"
+L22-DU1400,Lakshya2022_MatLett,coprecipitation,lab (calcined 850C),conventional,DUC,1400,,,not given,98,lower_bound,1.35,0.55,0.85,dropwise,no,"hold time/heating rate not stated in this paper"
+L22-IU1400,Lakshya2022_MatLett,coprecipitation,lab (calcined 850C),conventional,IUC,1400,,,not given,98,lower_bound,1.35,0.60,0.56,instant,no,"text calls this sample 'UC'; LF from Fig. 1; hold time not stated"
+L22-IC1400,Lakshya2022_MatLett,coprecipitation,lab (calcined 850C),conventional,ICC,1400,,,not given,98,lower_bound,1.50,0.60,0.40,instant,yes,"hold time not stated; resistivity ~40x lower than DUC at 200C/100kHz"
+J23-CS1400,Jha2023_JMR,coprecipitation,lab (calcined 850C/2h),conventional,CS,1400,2,2.5,uniaxial 6 t; vertical,97.5,reported,1.57,0.66,0.97,,,"97.5 +/- 0.58 % is the mean over ALL samples (CS and HP)"
+J23-HP1200,Jha2023_JMR,coprecipitation,lab (calcined 850C/2h),hot-press,HP1200,1200,0.033,5,graphite die 12.7 mm; 20 MPa from 1000C; vacuum,97.5,reported,0.200,0.065,0.33,,,"dwell 2 min; no cracks; breakdown strength worse than CS; transmittance 8% vs 44% (IR)"
+J23-HP1400,Jha2023_JMR,coprecipitation,lab (calcined 850C/2h),hot-press,HP1400,1400,0.033,5,graphite die 12.7 mm; 20 MPa from 1000C; vacuum,97.5,reported,2.0,0.8,0.49,,,"dwell 2 min; intergranular micro-cracks up to ~5 um; HP1300 exists but values not in main text"
+W12-H1500,Wang2012_IJRMHM,hydrothermal (PEG),lab (10-15 nm crystallites),conventional,hydrothermal compact,1500,5,,CIP 220 MPa,66.25,reported,,,,,,"open porous network; sintering heating rate not stated; powder route dominates densification"
